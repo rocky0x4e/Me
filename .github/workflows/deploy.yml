@@ -21,4 +21,4 @@ jobs:
       - name: deploy
         run: |
           # Replace this with your restart command
-          docker compose up -d --force-recreate
+          podman compose up -d --force-recreate
