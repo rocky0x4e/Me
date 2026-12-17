@@ -5,7 +5,7 @@
 
 {% block content %}
 <main class="main">
-    <a type="button" href="{{ url_for('static', filename='{{ resume }}') }}" class="btn_download">
+    <a type="button" href="{{ url_for('static', filename=resume) }}" class="btn_download">
         <img height="100%" width="100%" src="{{ url_for('static', filename='icons/download.svg') }}"
             alt="download button" />
     </a>
